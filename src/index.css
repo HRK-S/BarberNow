@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ajustes rápidos (opcional) */
+html, body, #root {
+  height: 100%;
+}
+
+/* Pequena melhoria visual para o container do app quando Tailwind estiver ativo */
+.app-phone {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}

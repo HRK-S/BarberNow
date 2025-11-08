@@ -1,0 +1,5 @@
+# Dependências do Node
+node_modules/
+
+# Não commitar variáveis de ambiente
+.env
